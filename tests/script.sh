@@ -68,7 +68,7 @@ for STACK_DIR in "${STACK_DIRS[@]}"; do
   cd "$STACK_DIR"
   terragrunt stack run plan  \
   --source-map "git::https://github.com/canonical/charmed-maas-terraform-deployment.git=$ROOT_DIR"
-  
+
   terragrunt stack run apply \
   --source-map "git::https://github.com/canonical/charmed-maas-terraform-deployment.git=$ROOT_DIR" \
   --non-interactive
@@ -113,9 +113,9 @@ for STACK_DIR in "${STACK_DIRS[@]}"; do
     export TF_ACC_TAG_MACHINES="acceptance-vm"
     export TF_ACC_MACHINE_HOSTNAME="acceptance-vm"
     export TF_ACC_RACK_CONTROLLER_HOSTNAME="$RACK_CONTROLLER"
-    export TF_ACC_BOOT_RESOURCES_OS="noble"
-    export TF_ACC_CONFIGURATION_DISTRO_SERIES="noble"
-    export MAAS_VERSION="3.7"
+    export TF_ACC_BOOT_RESOURCES_OS="resolute"
+    export TF_ACC_CONFIGURATION_DISTRO_SERIES="resolute"
+    export MAAS_VERSION="3.8"
 
     # Run a subset of Terraform provider acceptance tests to validate the
     # deployment without increasing the likelihood of flaky tests.

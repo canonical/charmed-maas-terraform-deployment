@@ -263,7 +263,7 @@ unit "maas_config" {
     image_server_url = "http://images.maas.io/ephemeral-v3/stable/"
     // Configure MAAS to download these images immediately. Each key is the release name and the value is a map of architectures and - optionally - sub-architectures. You must specify all images used in your deployment here, including the automatically synced default commissioning image.
     boot_selections = {
-      noble = {
+      resolute = {
         arches    = ["amd64"]
         subarches = ["generic"]
       }
